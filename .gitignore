@@ -1,0 +1,20 @@
+# Various IDEs and Editors
+.vscode/
+.idea/
+**/*~
+node_modules
+dist
+.dfx
+.env
+.cache
+*.log
+# Mac OSX temporary files
+.DS_Store
+**/.DS_Store
+
+# dfx temporary files
+.dfx/
+
+# frontend code
+node_modules/
+dist/
